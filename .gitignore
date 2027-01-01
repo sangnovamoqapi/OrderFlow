@@ -1,0 +1,80 @@
+## .NET / Build Output
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.log
+artifacts/
+out/
+publish/
+
+## Visual Studio / IDEs
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.cache
+*.swp
+*.swo
+
+## Test & Coverage
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+
+## NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+## Secrets & Local Config
+secrets.json
+user-jwts.json
+appsettings.Local.json
+*.local.json
+.env
+.env.*
+!.env.example
+*.pfx
+*.key
+*.pem
+*.crt
+docs/
+## SQL Server LocalDB / Database Files
+*.mdf
+*.ldf
+*.ndf
+
+## Angular / Node (client/ - Lab 5)
+client/node_modules/
+client/dist/
+client/.angular/
+client/out-tsc/
+client/tmp/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tsbuildinfo
+
+## Docker Local Overrides
+docker-compose.override.yml
+
+## OS Artifacts
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
